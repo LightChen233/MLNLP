@@ -216,6 +216,8 @@ p { margin: 0 0 1rem; }
 .footer-top h4 { margin: 0 0 16px; color: var(--heading); font-size: 17px; font-weight: 600; }
 .footer-wechat img { display: block; width: 140px; height: 140px; max-width: 100%; padding: 6px; object-fit: contain; border-radius: 6px; background: #fff; border: 1px solid #e2e2e2; }
 .footer-contact p { overflow-wrap: anywhere; }
+.registration-link { margin: 10px 0 0; font-size: 14px; }
+.registration-link a { color: var(--accent-dark); }
 .footer-contact strong { font-weight: 500; }
 .footer-contact a { color: var(--accent-dark); }
 .social-links { display: flex; gap: 8px; margin-top: 17px; }
