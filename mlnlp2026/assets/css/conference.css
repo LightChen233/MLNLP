@@ -262,13 +262,23 @@ p { margin: 0 0 1rem; }
   .section-header h2 { font-size: 30px; }
   .about-item { padding: 22px; }
   .about-item p { font-size: 17px; }
-  #schedule .nav-tabs { gap: 8px; }
-  #schedule .nav-tabs .nav-link { min-height: 44px; padding-inline: 10px; font-size: 15px; }
+  #schedule .nav-tabs { --tab-gap: 6px; gap: var(--tab-gap); }
+  #schedule .nav-item { flex: 0 0 calc((100% - 3 * var(--tab-gap)) / 4); min-width: 0; }
+  #schedule .nav-tabs .nav-link {
+    height: 100%;
+    min-height: 44px;
+    padding: 6px 3px;
+    font-size: clamp(12px, 3.25vw, 14px);
+    line-height: 1.35;
+    white-space: normal;
+    text-wrap: balance;
+  }
   .schedule-chair-item { padding: 25px 22px; }
   .session-heading h3 { font-size: 25px; }
   .session-chairs { gap: 14px 20px; margin-block: 18px; padding-bottom: 18px; }
-  .chair-list { gap: 16px 28px; }
-  .chair-card { gap: 10px; }
+  .chair-section-label { flex-basis: 100%; text-align: center; }
+  .chair-list { width: min(100%, 420px); align-items: flex-start; gap: 12px; text-align: center; }
+  .chair-card { flex: 0 0 calc(50% - 6px); flex-direction: column; gap: 10px; }
   .chair-portrait { flex-basis: 60px; width: 60px; height: 60px; }
   .chair-name { font-size: 16px; }
   .chair-affiliation { font-size: 14px; }
@@ -311,11 +321,8 @@ p { margin: 0 0 1rem; }
   .schedule-chair-item { padding: 22px 18px; }
   .session-meta { flex-direction: column; gap: 4px; }
   .session-date { padding-left: 0; border-left: 0; }
-  .chair-section-label { flex-basis: 100%; text-align: center; }
   .session-heading h3 { font-size: 23px; }
-  .chair-list { flex-direction: column; align-items: stretch; width: min(100%, 280px); gap: 18px; }
   .chair-portrait { flex-basis: 48px; width: 48px; height: 48px; }
-  .chair-card { gap: 14px; max-width: none; }
   #schedule .schedule-item { grid-template-columns: 48px minmax(0, 1fr); gap: 13px; padding: 20px 16px; }
   .speaker { width: 48px; height: 48px; }
   .talk-affiliation { flex-basis: 100%; padding-left: 0; border-left: 0; font-size: 14px; }
